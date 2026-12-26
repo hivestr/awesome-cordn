@@ -26,6 +26,7 @@ To add, change or remove a room, ask Scout in [Room of Rooms](https://cordn.net/
 
 - **cordn.net**: The official Cordn web client — private group messaging with MLS end-to-end encryption and Nostr-based identity. Open source. [cordn.net](https://cordn.net)
 - **Staircase**: Staircase's web app — a private messenger built on Cordn, with MLS-encrypted groups carried over Nostr relays. Installable as a PWA. [staircase.chat](https://staircase.chat)
+- **Preserve test**: temporary entry to verify hand edits survive regeneration.
 
 ## Mobile Client
 
