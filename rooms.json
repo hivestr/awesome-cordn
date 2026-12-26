@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-26",
   "categories": [
-    "Cordn & Nostr",
+    "Public Starter Rooms",
     "Bitcoin & Lightning",
     "Tech & Development",
     "Privacy & Security",
@@ -17,7 +17,7 @@
       "id": 1,
       "name": "Cordn",
       "description": "The public room for the Cordn protocol: questions, help and talk about Cordn apps, clients and coordinators.",
-      "category": "Cordn & Nostr",
+      "category": "Public Starter Rooms",
       "code": "cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsy9nhwden5te0wfjkccte9ec8y6tdv9kzumn9wspp6amnwvaz7tmrdaexgm3wvejk2ern9eex2mrp0yh8gmm0d3eszgyjw57tuclfg0gvfgxxr469gduf9tmwnrchnnsy575x82k5uq9355qzgdpcv4snqvehxuknscf3xqkngvecxvknjvfj8ykkzwfj8p3k2ct9xqerxvshng3mp",
       "link": "https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsy9nhwden5te0wfjkccte9ec8y6tdv9kzumn9wspp6amnwvaz7tmrdaexgm3wvejk2ern9eex2mrp0yh8gmm0d3eszgyjw57tuclfg0gvfgxxr469gduf9tmwnrchnnsy575x82k5uq9355qzgdpcv4snqvehxuknscf3xqkngvecxvknjvfj8ykkzwfj8p3k2ct9xqerxvshng3mp",
       "added": "2026-12-26"

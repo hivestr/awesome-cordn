@@ -51,4 +51,4 @@ To add, change or remove a room, ask Scout in [Room of Rooms](https://cordn.net/
 
 ---
 
-Written by a program from [rooms.json](rooms.json), last changed 2026-12-26. Changes made here by hand are overwritten.
+Written by a program from [rooms.json](rooms.json), last changed 2026-12-26. Sections between the manual markers are kept as edited on GitHub; everything else is regenerated.
