@@ -14,7 +14,7 @@ To add, change or remove a room, ask Scout in [Room of Rooms](https://cordn.net/
 
 ## Contents
 
-- [Web client](#web-client) (3)
+- [Web client](#web-client) (2)
 - [Mobile Client](#mobile-client) (2)
 - [Desktop Client](#desktop-client) (2)
 - [Coordinators](#coordinators) (3)
