@@ -11,13 +11,41 @@ To add, change or remove a room, ask Scout in [Room of Rooms](https://cordn.net/
 - [Cordn, the protocol](https://github.com/Cordn-msg/cordn)
 - [its specification](https://github.com/Cordn-msg/cordn/tree/master/spec)
 - [cordn-web, a web client](https://github.com/Cordn-msg/cordn-web)
-- [cordn-rs, a coordinator server](https://github.com/Cordn-msg/cordn-rs)
 
 ## Contents
 
-- [Cordn &amp; Nostr](#cordn--nostr) (1)
+- [Web client](#web-client) (2)
+- [Mobile Client](#mobile-client) (2)
+- [Desktop Client](#desktop-client) (2)
+- [Coordinators](#coordinators) (3)
+- [Public Starter Rooms](#public-starter-rooms) (1)
 
-## Cordn &amp; Nostr
+<!-- manual:start -->
+
+## Web client
+
+- **cordn.net**: The official Cordn web client — private group messaging with MLS end-to-end encryption and Nostr-based identity. Open source. [cordn.net](https://cordn.net)
+- **Staircase**: Staircase's web app — a private messenger built on Cordn, with MLS-encrypted groups carried over Nostr relays. Installable as a PWA. [staircase.chat](https://staircase.chat)
+
+## Mobile Client
+
+- **Cordn for Android**: The official Cordn Android app — MLS end-to-end encrypted group messaging with Nostr identity. On Zapstore and Obtainium. [Cordn for Android](https://zapstore.dev/apps/org.cordn.app)
+- **Staircase for Android**: Staircase's Android app — MLS-encrypted groups over Nostr relays, with your choice of coordinators. On Zapstore. [Staircase for Android](https://zapstore.dev/apps/tools.relay.staircase)
+
+## Desktop Client
+
+- **Hushroom**: A native GPUI desktop client for Cordn — MLS group messaging with E2EE voice, video and screen-share calls. macOS, Linux and Windows. [Hushroom](https://github.com/HiveTalk/hushroom)
+- **Staircase for desktop**: Staircase's Linux desktop app — deb, rpm and Arch packages (macOS planned). [Staircase releases](https://code.relay.tools/opensauce/staircase/-/releases)
+
+## Coordinators
+
+- **cordn-rs**: The Cordn coordinator server in Rust — orders and stores ciphertext it cannot read, reached over Nostr relays. [cordn-rs](https://github.com/Cordn-msg/cordn-rs)
+- **cordn-go**: A native Go port of the Cordn MLS delivery coordinator. [cordn-go](https://github.com/bitkarrot/cordn-go)
+- **newlay**: A self-hosted Nostr relay for Android and Linux with a built-in Cordn coordinator — run your own coordinator at home. [newlay](https://code.relay.tools/opensauce/newlay)
+
+<!-- manual:end -->
+
+## Public Starter Rooms
 
 - **Cordn**: The public room for the Cordn protocol\: questions, help and talk about Cordn apps, clients and coordinators. [Join Cordn](https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsy9nhwden5te0wfjkccte9ec8y6tdv9kzumn9wspp6amnwvaz7tmrdaexgm3wvejk2ern9eex2mrp0yh8gmm0d3eszgyjw57tuclfg0gvfgxxr469gduf9tmwnrchnnsy575x82k5uq9355qzgdpcv4snqvehxuknscf3xqkngvecxvknjvfj8ykkzwfj8p3k2ct9xqerxvshng3mp)
 
