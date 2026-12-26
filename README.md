@@ -19,7 +19,7 @@ To add, change or remove a room, ask Scout in [Room of Rooms](https://cordn.net/
 
 ## Cordn &amp; Nostr
 
-- **Cordn**: The public room for the Cordn protocol\: questions, help and talk about Cordn apps, clients and coordinators. [Join](https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsy9nhwden5te0wfjkccte9ec8y6tdv9kzumn9wspp6amnwvaz7tmrdaexgm3wvejk2ern9eex2mrp0yh8gmm0d3eszgyjw57tuclfg0gvfgxxr469gduf9tmwnrchnnsy575x82k5uq9355qzgdpcv4snqvehxuknscf3xqkngvecxvknjvfj8ykkzwfj8p3k2ct9xqerxvshng3mp) · `cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsy9nhwden5te0wfjkccte9ec8y6tdv9kzumn9wspp6amnwvaz7tmrdaexgm3wvejk2ern9eex2mrp0yh8gmm0d3eszgyjw57tuclfg0gvfgxxr469gduf9tmwnrchnnsy575x82k5uq9355qzgdpcv4snqvehxuknscf3xqkngvecxvknjvfj8ykkzwfj8p3k2ct9xqerxvshng3mp`
+- **Cordn**: The public room for the Cordn protocol\: questions, help and talk about Cordn apps, clients and coordinators. [Join](https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsy9nhwden5te0wfjkccte9ec8y6tdv9kzumn9wspp6amnwvaz7tmrdaexgm3wvejk2ern9eex2mrp0yh8gmm0d3eszgyjw57tuclfg0gvfgxxr469gduf9tmwnrchnnsy575x82k5uq9355qzgdpcv4snqvehxuknscf3xqkngvecxvknjvfj8ykkzwfj8p3k2ct9xqerxvshng3mp)`Cordn`
 
 ---
 
