@@ -14,7 +14,7 @@ Cordn is a protocol for private group messaging. Groups are end-to-end encrypted
 - [Mobile Client](#mobile-client) (2)
 - [Desktop Client](#desktop-client) (2)
 - [Coordinators](#coordinators) (3)
-- [Public Starter Rooms](#public-starter-rooms) (2)
+- [Public Starter Rooms](#public-starter-rooms) (3)
 
 <!-- manual:start -->
 
@@ -51,7 +51,8 @@ To add, change or remove a room, ask Scout in [Room of Rooms](https://cordn.net/
 
 - **Cordn**: The public room for the Cordn protocol\: questions, help and talk about Cordn apps, clients and coordinators. [Join Cordn](https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsy9nhwden5te0wfjkccte9ec8y6tdv9kzumn9wspp6amnwvaz7tmrdaexgm3wvejk2ern9eex2mrp0yh8gmm0d3eszgyjw57tuclfg0gvfgxxr469gduf9tmwnrchnnsy575x82k5uq9355qzgdpcv4snqvehxuknscf3xqkngvecxvknjvfj8ykkzwfj8p3k2ct9xqerxvshng3mp)
 - **Room of Rooms**: Scout's home room on Cordn\: ask to join to find rooms in the public directory or request a listing. [Join Room of Rooms](https://cordn.net/chat/cordn1qgwhwumn8ghj7cm0wfjxutnhd9ex2tngd9mx2arpd34jummjvuqjqnksxlc6lcxalact8vlc64hh9x3gsd0p6kqn36f2yg984acj0l4sqqjxzvryxsmk2wps95mrwct9956r2vf3943rsvrz956xxepjxqcnyce5xqmrjlvknag)
+- **The Hushroom**: The community room for Hushroom, the native Cordn desktop client — talk about the app, Cordn, and related projects. [Join The Hushroom](https://cordn.net/chat/cordn1qgwhwumn8ghj7cm0wfjxutnhd9ex2tngd9mx2arpd34jummjvuqjqnksxlc6lcxalact8vlc64hh9x3gsd0p6kqn36f2yg984acj0l4sqqjxyve5v3jrsd3594jnxdp4956rvcec943rwvm994jngve5v5enwdp4xqmxgtqxcsp)
 
 ---
 
-Written by a program from [rooms.json](rooms.json), last changed 2026-12-26. Sections between the manual markers are kept as edited on GitHub; everything else is regenerated.
+Written by a program from [rooms.json](rooms.json), last changed 2026-12-27. Sections between the manual markers are kept as edited on GitHub; everything else is regenerated.
