@@ -31,6 +31,7 @@ Cordn is a protocol for private group messaging. Groups are end-to-end encrypted
 ## Desktop Client
 
 - **Hushroom by HiveTalk**: A native GPUI desktop client for Cordn — MLS group messaging with E2EE voice, video and screen-share calls. macOS, Linux and Windows. [Hushroom](https://github.com/HiveTalk/hushroom)
+- **Umbra** (legacy): The former name of Hushroom — renamed to [Hushroom by HiveTalk](https://github.com/HiveTalk/hushroom); this repo is kept for history. [Umbra](https://github.com/mycelium-apps/umbra)
 - **Staircase for desktop**: Staircase's Linux desktop app — deb, rpm and Arch packages (macOS planned). [Staircase releases](https://code.relay.tools/opensauce/staircase/-/releases)
 
 ## Coordinators
