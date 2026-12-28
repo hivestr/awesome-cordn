@@ -14,15 +14,6 @@
   ],
   "rooms": [
     {
-      "id": 6,
-      "name": "CLI Test Room",
-      "description": "temporary smoke-test room, please reject",
-      "category": "Other",
-      "code": "cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsyyrhwden5te0wpexjmtpdshxuet5qgxhwumn8ghj7mn0wvhxcmmvqg2hwumn8ghj7un9d3shjtnyd968gmewwp6kyqfqht39alqldfy5r74zavp4p2g45je7xkpr8hqumnz2q4syfkf3ppgsqsrpxpnrqcfcv5mnyc358qmnjc3jx33ngvr9xu6ryctr893rjvf389skxdt9vgunqvejvfjr2dtp8p3x2wtr8qenydm9x4nrswp5x5ck2mq828p",
-      "link": "https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsyyrhwden5te0wpexjmtpdshxuet5qgxhwumn8ghj7mn0wvhxcmmvqg2hwumn8ghj7un9d3shjtnyd968gmewwp6kyqfqht39alqldfy5r74zavp4p2g45je7xkpr8hqumnz2q4syfkf3ppgsqsrpxpnrqcfcv5mnyc358qmnjc3jx33ngvr9xu6ryctr893rjvf389skxdt9vgunqvejvfjr2dtp8p3x2wtr8qenydm9x4nrswp5x5ck2mq828p",
-      "added": "2026-12-28"
-    },
-    {
       "id": 1,
       "name": "Cordn",
       "description": "The public room for the Cordn protocol: questions, help and talk about Cordn apps, clients and coordinators.",
