@@ -16,6 +16,7 @@ Cordn is a protocol for private group messaging. Groups are end-to-end encrypted
 - [Coordinators](#coordinators) (3)
 - [Public Starter Rooms](#public-starter-rooms) (3)
 - [Social &amp; Chat](#social--chat) (2)
+- [Other](#other) (1)
 
 <!-- manual:start -->
 
@@ -59,6 +60,10 @@ To add, change or remove a room, ask Scout in [Room of Rooms](https://cordn.net/
 
 - **LittleBit's General**: LittleBit's main community on Cordn. Games, tech, banter. [Join LittleBit's General](https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsyxnhwden5te0wfjkcctexghxxmmww3jhsarkd5hx7un8qgt8wumn8ghj7un9d3shjtnswf5k6ctv9ehx2aqpyzf82097v05585xy5rrp6az5x7yj4ahf3uteecz202rr4t2wqzc62qpyx3nrzdmrxejxxtfhxsmkztf5xycn2tfcx9jrqtfhx3skvefjxuukyefs8qyw8pfy)
 - **The Grumpy Cat Club**: Just a place for grumpy cats to hang out in [Join The Grumpy Cat Club](https://cordn.net/chat/cordn1qgwhwumn8ghj7cm0wfjxutnxv4jkguewwfjkccte9e6x7mmvwvqjqs8q8exe2f7vx7yu36czgajdktxveysseldw3xqhx4tp7y7wk9hpqqjxyv34xqekvwp5956kzvrr956rzvpe943xxcfs956k2wr9vdjnzepjvservjllnme)
+
+## Other
+
+- **CLI Test Room**: temporary smoke-test room, please reject [Join CLI Test Room](https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsyyrhwden5te0wpexjmtpdshxuet5qgxhwumn8ghj7mn0wvhxcmmvqg2hwumn8ghj7un9d3shjtnyd968gmewwp6kyqfqht39alqldfy5r74zavp4p2g45je7xkpr8hqumnz2q4syfkf3ppgsqsrpxpnrqcfcv5mnyc358qmnjc3jx33ngvr9xu6ryctr893rjvf389skxdt9vgunqvejvfjr2dtp8p3x2wtr8qenydm9x4nrswp5x5ck2mq828p)
 
 ---
 
