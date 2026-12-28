@@ -12,7 +12,7 @@ Cordn is a protocol for private group messaging. Groups are end-to-end encrypted
 
 - [Web client](#web-client) (2)
 - [Mobile Client](#mobile-client) (2)
-- [Desktop Client](#desktop-client) (3)
+- [Desktop Client](#desktop-client) (2)
 - [Coordinators](#coordinators) (3)
 - [Public Starter Rooms](#public-starter-rooms) (3)
 - [Tech &amp; Development](#tech--development) (1)
