@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "categories": [
     "Public Starter Rooms",
     "Bitcoin & Lightning",
@@ -39,6 +39,15 @@
       "code": "cordn1qgwhwumn8ghj7cm0wfjxutnhd9ex2tngd9mx2arpd34jummjvuqjqnksxlc6lcxalact8vlc64hh9x3gsd0p6kqn36f2yg984acj0l4sqqjxyve5v3jrsd3594jnxdp4956rvcec943rwvm994jngve5v5enwdp4xqmxgtqxcsp",
       "link": "https://cordn.net/chat/cordn1qgwhwumn8ghj7cm0wfjxutnhd9ex2tngd9mx2arpd34jummjvuqjqnksxlc6lcxalact8vlc64hh9x3gsd0p6kqn36f2yg984acj0l4sqqjxyve5v3jrsd3594jnxdp4956rvcec943rwvm994jngve5v5enwdp4xqmxgtqxcsp",
       "added": "2026-12-27"
+    },
+    {
+      "id": 5,
+      "name": "The Grumpy Cat Club",
+      "description": "Just a place for grumpy cats to hang out in",
+      "category": "Social & Chat",
+      "code": "cordn1qgwhwumn8ghj7cm0wfjxutnxv4jkguewwfjkccte9e6x7mmvwvqjqs8q8exe2f7vx7yu36czgajdktxveysseldw3xqhx4tp7y7wk9hpqqjxyv34xqekvwp5956kzvrr956rzvpe943xxcfs956k2wr9vdjnzepjvservjllnme",
+      "link": "https://cordn.net/chat/cordn1qgwhwumn8ghj7cm0wfjxutnxv4jkguewwfjkccte9e6x7mmvwvqjqs8q8exe2f7vx7yu36czgajdktxveysseldw3xqhx4tp7y7wk9hpqqjxyv34xqekvwp5956kzvrr956rzvpe943xxcfs956k2wr9vdjnzepjvservjllnme",
+      "added": "2026-12-28"
     }
   ]
 }
