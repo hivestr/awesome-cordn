@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "categories": [
     "Public Starter Rooms",
     "Bitcoin & Lightning",
@@ -39,6 +39,15 @@
       "code": "cordn1qgwhwumn8ghj7cm0wfjxutnhd9ex2tngd9mx2arpd34jummjvuqjqnksxlc6lcxalact8vlc64hh9x3gsd0p6kqn36f2yg984acj0l4sqqjxyve5v3jrsd3594jnxdp4956rvcec943rwvm994jngve5v5enwdp4xqmxgtqxcsp",
       "link": "https://cordn.net/chat/cordn1qgwhwumn8ghj7cm0wfjxutnhd9ex2tngd9mx2arpd34jummjvuqjqnksxlc6lcxalact8vlc64hh9x3gsd0p6kqn36f2yg984acj0l4sqqjxyve5v3jrsd3594jnxdp4956rvcec943rwvm994jngve5v5enwdp4xqmxgtqxcsp",
       "added": "2026-12-27"
+    },
+    {
+      "id": 4,
+      "name": "LittleBit's General",
+      "description": "LittleBit's main community on Cordn. Games, tech, banter.",
+      "category": "Social & Chat",
+      "code": "cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsyxnhwden5te0wfjkcctexghxxmmww3jhsarkd5hx7un8qgt8wumn8ghj7un9d3shjtnswf5k6ctv9ehx2aqpyzf82097v05585xy5rrp6az5x7yj4ahf3uteecz202rr4t2wqzc62qpyx3nrzdmrxejxxtfhxsmkztf5xycn2tfcx9jrqtfhx3skvefjxuukyefs8qyw8pfy",
+      "link": "https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsyxnhwden5te0wfjkcctexghxxmmww3jhsarkd5hx7un8qgt8wumn8ghj7un9d3shjtnswf5k6ctv9ehx2aqpyzf82097v05585xy5rrp6az5x7yj4ahf3uteecz202rr4t2wqzc62qpyx3nrzdmrxejxxtfhxsmkztf5xycn2tfcx9jrqtfhx3skvefjxuukyefs8qyw8pfy",
+      "added": "2026-12-28"
     }
   ]
 }
