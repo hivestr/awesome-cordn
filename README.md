@@ -15,6 +15,7 @@ Cordn is a protocol for private group messaging. Groups are end-to-end encrypted
 - [Desktop Client](#desktop-client) (3)
 - [Coordinators](#coordinators) (3)
 - [Public Starter Rooms](#public-starter-rooms) (3)
+- [Social &amp; Chat](#social--chat) (2)
 
 <!-- manual:start -->
 
@@ -54,6 +55,11 @@ To add, change or remove a room, ask Scout in [Room of Rooms](https://cordn.net/
 - **Room of Rooms**: Scout's home room on Cordn\: ask to join to find rooms in the public directory or request a listing. [Join Room of Rooms](https://cordn.net/chat/cordn1qgwhwumn8ghj7cm0wfjxutnhd9ex2tngd9mx2arpd34jummjvuqjqnksxlc6lcxalact8vlc64hh9x3gsd0p6kqn36f2yg984acj0l4sqqjxzvryxsmk2wps95mrwct9956r2vf3943rsvrz956xxepjxqcnyce5xqmrjlvknag)
 - **The Hushroom**: The community room for Hushroom by HiveTalk, the native Cordn desktop client — talk about the app, Cordn, and related projects. [Join The Hushroom](https://cordn.net/chat/cordn1qgwhwumn8ghj7cm0wfjxutnhd9ex2tngd9mx2arpd34jummjvuqjqnksxlc6lcxalact8vlc64hh9x3gsd0p6kqn36f2yg984acj0l4sqqjxyve5v3jrsd3594jnxdp4956rvcec943rwvm994jngve5v5enwdp4xqmxgtqxcsp)
 
+## Social &amp; Chat
+
+- **LittleBit's General**: LittleBit's main community on Cordn. Games, tech, banter. [Join LittleBit's General](https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsyxnhwden5te0wfjkcctexghxxmmww3jhsarkd5hx7un8qgt8wumn8ghj7un9d3shjtnswf5k6ctv9ehx2aqpyzf82097v05585xy5rrp6az5x7yj4ahf3uteecz202rr4t2wqzc62qpyx3nrzdmrxejxxtfhxsmkztf5xycn2tfcx9jrqtfhx3skvefjxuukyefs8qyw8pfy)
+- **The Grumpy Cat Club**: Just a place for grumpy cats to hang out in [Join The Grumpy Cat Club](https://cordn.net/chat/cordn1qgwhwumn8ghj7cm0wfjxutnxv4jkguewwfjkccte9e6x7mmvwvqjqs8q8exe2f7vx7yu36czgajdktxveysseldw3xqhx4tp7y7wk9hpqqjxyv34xqekvwp5956kzvrr956rzvpe943xxcfs956k2wr9vdjnzepjvservjllnme)
+
 ---
 
-Written by a program from [rooms.json](rooms.json), last changed 2026-12-27. Sections between the manual markers are kept as edited on GitHub; everything else is regenerated.
+Written by a program from [rooms.json](rooms.json), last changed 2026-12-28. Sections between the manual markers are kept as edited on GitHub; everything else is regenerated.
