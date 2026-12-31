@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "categories": [
     "Public Starter Rooms",
     "Bitcoin & Lightning",
@@ -13,6 +13,15 @@
     "Other"
   ],
   "rooms": [
+    {
+      "id": 8,
+      "name": "The Genesis Consilience",
+      "description": "A debate room for discussing all things educational and philosophical",
+      "category": "Learning & Science",
+      "code": "cordn1qgwhwumn8ghj7cm0wfjxutnxv4jkguewwfjkccte9e6x7mmvwvqjqs8q8exe2f7vx7yu36czgajdktxveysseldw3xqhx4tp7y7wk9hpqqjx2v35ve3nqwpe95ek2c3c956xxe3c943rycmy94snwc3cxg6x2vfs8y6nzy5d5kw",
+      "link": "https://cordn.net/chat/cordn1qgwhwumn8ghj7cm0wfjxutnxv4jkguewwfjkccte9e6x7mmvwvqjqs8q8exe2f7vx7yu36czgajdktxveysseldw3xqhx4tp7y7wk9hpqqjx2v35ve3nqwpe95ek2c3c956xxe3c943rycmy94snwc3cxg6x2vfs8y6nzy5d5kw",
+      "added": "2026-12-31"
+    },
     {
       "id": 1,
       "name": "Cordn",
