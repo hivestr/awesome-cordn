@@ -17,7 +17,7 @@ Cordn is a protocol for private group messaging. Groups are end-to-end encrypted
 - [Public Starter Rooms](#public-starter-rooms) (3)
 - [Tech &amp; Development](#tech--development) (1)
 - [Learning &amp; Science](#learning--science) (1)
-- [Social &amp; Chat](#social--chat) (3)
+- [Social &amp; Chat](#social--chat) (4)
 
 <!-- manual:start -->
 
@@ -66,6 +66,7 @@ To add, change or remove a room, ask Scout in [Room of Rooms](https://cordn.net/
 
 ## Social &amp; Chat
 
+- **Deep Talks**: Long-winded conversations about philosophy, culture and more [Join Deep Talks](https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsyxnhwden5te0wfjkcctexghxxmmww3jhsarkd5hx7un8qgt8wumn8ghj7un9d3shjtnswf5k6ctv9ehx2aqzr4mhxue69uhkxmmjv3hzuen9v4j8xtnjv4kxz7fww3hk7mrnqysfyafuhe37js7scjsvv8t52smcj2hkax83088qffagvw4dfcqtrfgqysexgcf4x4nrzvedvgmn2dpdxsenzepd8qursv3d8qexgdp38pjkzvnpx5uqer3gcz)
 - **LittleBit's General**: LittleBit's main community on Cordn. Games, tech, banter. [Join LittleBit's General](https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsyxnhwden5te0wfjkcctexghxxmmww3jhsarkd5hx7un8qgt8wumn8ghj7un9d3shjtnswf5k6ctv9ehx2aqpyzf82097v05585xy5rrp6az5x7yj4ahf3uteecz202rr4t2wqzc62qpyx3nrzdmrxejxxtfhxsmkztf5xycn2tfcx9jrqtfhx3skvefjxuukyefs8qyw8pfy)
 - **The Grumpy Cat Club**: Just a place for grumpy cats to hang out in [Join The Grumpy Cat Club](https://cordn.net/chat/cordn1qgwhwumn8ghj7cm0wfjxutnxv4jkguewwfjkccte9e6x7mmvwvqjqs8q8exe2f7vx7yu36czgajdktxveysseldw3xqhx4tp7y7wk9hpqqjxyv34xqekvwp5956kzvrr956rzvpe943xxcfs956k2wr9vdjnzepjvservjllnme)
 - **The Meme Room**: Meme stream media for your entertainment. [Join The Meme Room](https://cordn.net/chat/cordn1qgv8wumn8ghj7mn9wakxz7fwwfjkccte9e6x7mmvwvqjqpunqu2rfdyfzrw08zl6ld6t5c8fej4lttkcrdzkw50uhf677cplqqjxxvf5venrwdt9943nwwrp956rzvf394skgdnx95ex2ep3x5unqvp3xyurg270x3c)
