@@ -16,7 +16,8 @@ Cordn is a protocol for private group messaging. Groups are end-to-end encrypted
 - [Coordinators](#coordinators) (3)
 - [Public Starter Rooms](#public-starter-rooms) (3)
 - [Tech &amp; Development](#tech--development) (1)
-- [Social &amp; Chat](#social--chat) (2)
+- [Learning &amp; Science](#learning--science) (1)
+- [Social &amp; Chat](#social--chat) (3)
 
 <!-- manual:start -->
 
@@ -59,12 +60,16 @@ To add, change or remove a room, ask Scout in [Room of Rooms](https://cordn.net/
 
 - **Bookshelf**: A chat about the Bookshelf app, bug reports and feature requests. [Join Bookshelf](https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsyxnhwden5te0wfjkcctexghxxmmww3jhsarkd5hx7un8qgt8wumn8ghj7un9d3shjtnswf5k6ctv9ehx2aqzr4mhxue69uhkxmmjv3hzuen9v4j8xtnjv4kxz7fww3hk7mrnqysfyafuhe37js7scjsvv8t52smcj2hkax83088qffagvw4dfcqtrfgqysmrwwtpxf3rqvpdxsmxzcedx3jkxwfdvfjrvvfdxsekvdmz8yckxdp4xp3s6mydp3)
 
+## Learning &amp; Science
+
+- **The Genesis Consilience**: A debate room for discussing all things educational and philosophical [Join The Genesis Consilience](https://cordn.net/chat/cordn1qgwhwumn8ghj7cm0wfjxutnxv4jkguewwfjkccte9e6x7mmvwvqjqs8q8exe2f7vx7yu36czgajdktxveysseldw3xqhx4tp7y7wk9hpqqjx2v35ve3nqwpe95ek2c3c956xxe3c943rycmy94snwc3cxg6x2vfs8y6nzy5d5kw)
+
 ## Social &amp; Chat
 
 - **LittleBit's General**: LittleBit's main community on Cordn. Games, tech, banter. [Join LittleBit's General](https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsyxnhwden5te0wfjkcctexghxxmmww3jhsarkd5hx7un8qgt8wumn8ghj7un9d3shjtnswf5k6ctv9ehx2aqpyzf82097v05585xy5rrp6az5x7yj4ahf3uteecz202rr4t2wqzc62qpyx3nrzdmrxejxxtfhxsmkztf5xycn2tfcx9jrqtfhx3skvefjxuukyefs8qyw8pfy)
 - **The Grumpy Cat Club**: Just a place for grumpy cats to hang out in [Join The Grumpy Cat Club](https://cordn.net/chat/cordn1qgwhwumn8ghj7cm0wfjxutnxv4jkguewwfjkccte9e6x7mmvwvqjqs8q8exe2f7vx7yu36czgajdktxveysseldw3xqhx4tp7y7wk9hpqqjxyv34xqekvwp5956kzvrr956rzvpe943xxcfs956k2wr9vdjnzepjvservjllnme)
-- **The Meme Room**: Meme stream media for your entertainment. [Join The Meme-stream Media](https://cordn.net/chat/cordn1qgv8wumn8ghj7mn9wakxz7fwwfjkccte9e6x7mmvwvqjqpunqu2rfdyfzrw08zl6ld6t5c8fej4lttkcrdzkw50uhf677cplqqjxxvf5venrwdt9943nwwrp956rzvf394skgdnx95ex2ep3x5unqvp3xyurg270x3c?m=eyJuYW1lIjoiTWVtZS1zdHJlYW0gTWVkaWEiLCJpY29uIjoi8J-YjiJ9)
+- **The Meme Room**: Meme stream media for your entertainment. [Join The Meme Room](https://cordn.net/chat/cordn1qgv8wumn8ghj7mn9wakxz7fwwfjkccte9e6x7mmvwvqjqpunqu2rfdyfzrw08zl6ld6t5c8fej4lttkcrdzkw50uhf677cplqqjxxvf5venrwdt9943nwwrp956rzvf394skgdnx95ex2ep3x5unqvp3xyurg270x3c)
 
 ---
 
-Written by a program from [rooms.json](rooms.json), last changed 2026-12-28. Sections between the manual markers are kept as edited on GitHub; everything else is regenerated.
+Written by a program from [rooms.json](rooms.json), last changed 2026-12-31. Sections between the manual markers are kept as edited on GitHub; everything else is regenerated.

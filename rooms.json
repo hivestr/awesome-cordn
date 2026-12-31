@@ -14,7 +14,7 @@
   ],
   "rooms": [
     {
-      "id": 8,
+      "id": 9,
       "name": "The Genesis Consilience",
       "description": "A debate room for discussing all things educational and philosophical",
       "category": "Learning & Science",
@@ -66,6 +66,15 @@
       "code": "cordn1qgwhwumn8ghj7cm0wfjxutnxv4jkguewwfjkccte9e6x7mmvwvqjqs8q8exe2f7vx7yu36czgajdktxveysseldw3xqhx4tp7y7wk9hpqqjxyv34xqekvwp5956kzvrr956rzvpe943xxcfs956k2wr9vdjnzepjvservjllnme",
       "link": "https://cordn.net/chat/cordn1qgwhwumn8ghj7cm0wfjxutnxv4jkguewwfjkccte9e6x7mmvwvqjqs8q8exe2f7vx7yu36czgajdktxveysseldw3xqhx4tp7y7wk9hpqqjxyv34xqekvwp5956kzvrr956rzvpe943xxcfs956k2wr9vdjnzepjvservjllnme",
       "added": "2026-12-28"
+    },
+    {
+      "id": 8,
+      "name": "The Meme Room",
+      "description": "Meme stream media for your entertainment.",
+      "category": "Social & Chat",
+      "code": "cordn1qgv8wumn8ghj7mn9wakxz7fwwfjkccte9e6x7mmvwvqjqpunqu2rfdyfzrw08zl6ld6t5c8fej4lttkcrdzkw50uhf677cplqqjxxvf5venrwdt9943nwwrp956rzvf394skgdnx95ex2ep3x5unqvp3xyurg270x3c",
+      "link": "https://cordn.net/chat/cordn1qgv8wumn8ghj7mn9wakxz7fwwfjkccte9e6x7mmvwvqjqpunqu2rfdyfzrw08zl6ld6t5c8fej4lttkcrdzkw50uhf677cplqqjxxvf5venrwdt9943nwwrp956rzvf394skgdnx95ex2ep3x5unqvp3xyurg270x3c",
+      "added": "2026-12-31"
     },
     {
       "id": 7,
