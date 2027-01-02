@@ -15,7 +15,7 @@ Cordn is a protocol for private group messaging. Groups are end-to-end encrypted
 - [Desktop Client](#desktop-client) (2)
 - [Coordinators](#coordinators) (3)
 - [Public Starter Rooms](#public-starter-rooms) (3)
-- [Tech &amp; Development](#tech--development) (1)
+- [Tech &amp; Development](#tech--development) (2)
 - [Learning &amp; Science](#learning--science) (1)
 - [Social &amp; Chat](#social--chat) (4)
 
@@ -59,6 +59,7 @@ To add, change or remove a room, ask Scout in [Room of Rooms](https://cordn.net/
 ## Tech &amp; Development
 
 - **Bookshelf**: A chat about the Bookshelf app, bug reports and feature requests. [Join Bookshelf](https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsyxnhwden5te0wfjkcctexghxxmmww3jhsarkd5hx7un8qgt8wumn8ghj7un9d3shjtnswf5k6ctv9ehx2aqzr4mhxue69uhkxmmjv3hzuen9v4j8xtnjv4kxz7fww3hk7mrnqysfyafuhe37js7scjsvv8t52smcj2hkax83088qffagvw4dfcqtrfgqysmrwwtpxf3rqvpdxsmxzcedx3jkxwfdvfjrvvfdxsekvdmz8yckxdp4xp3s6mydp3)
+- **Ngit**: A room to discuss ngit \(gitworkshop.dev\) and Nostr git repository management/use/hosting. [Join Ngit](https://cordn.net/chat/cordn1qgv8wumn8ghj7mn9wakxz7fwwfjkccte9e6x7mmvwvqjqpunqu2rfdyfzrw08zl6ld6t5c8fej4lttkcrdzkw50uhf677cplqqjxydmzvfnrsdph943rsdp5956rqve594snjef395urwdpsxs6rsv3svs6rxn4x5xk)
 
 ## Learning &amp; Science
 
@@ -73,4 +74,4 @@ To add, change or remove a room, ask Scout in [Room of Rooms](https://cordn.net/
 
 ---
 
-Written by a program from [rooms.json](rooms.json), last changed 2026-12-31. Sections between the manual markers are kept as edited on GitHub; everything else is regenerated.
+Written by a program from [rooms.json](rooms.json), last changed 2027-01-02. Sections between the manual markers are kept as edited on GitHub; everything else is regenerated.

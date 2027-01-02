@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-02",
   "categories": [
     "Public Starter Rooms",
     "Bitcoin & Lightning",
@@ -93,6 +93,15 @@
       "code": "cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsyxnhwden5te0wfjkcctexghxxmmww3jhsarkd5hx7un8qgt8wumn8ghj7un9d3shjtnswf5k6ctv9ehx2aqzr4mhxue69uhkxmmjv3hzuen9v4j8xtnjv4kxz7fww3hk7mrnqysfyafuhe37js7scjsvv8t52smcj2hkax83088qffagvw4dfcqtrfgqysmrwwtpxf3rqvpdxsmxzcedx3jkxwfdvfjrvvfdxsekvdmz8yckxdp4xp3s6mydp3",
       "link": "https://cordn.net/chat/cordn1qgvhwumn8ghj7un9d3shjtnrdah8getcw3mx6tn0wfnsyxnhwden5te0wfjkcctexghxxmmww3jhsarkd5hx7un8qgt8wumn8ghj7un9d3shjtnswf5k6ctv9ehx2aqzr4mhxue69uhkxmmjv3hzuen9v4j8xtnjv4kxz7fww3hk7mrnqysfyafuhe37js7scjsvv8t52smcj2hkax83088qffagvw4dfcqtrfgqysmrwwtpxf3rqvpdxsmxzcedx3jkxwfdvfjrvvfdxsekvdmz8yckxdp4xp3s6mydp3",
       "added": "2026-12-28"
+    },
+    {
+      "id": 11,
+      "name": "Ngit",
+      "description": "A room to discuss ngit (gitworkshop.dev) and Nostr git repository management/use/hosting.",
+      "category": "Tech & Development",
+      "code": "cordn1qgv8wumn8ghj7mn9wakxz7fwwfjkccte9e6x7mmvwvqjqpunqu2rfdyfzrw08zl6ld6t5c8fej4lttkcrdzkw50uhf677cplqqjxydmzvfnrsdph943rsdp5956rqve594snjef395urwdpsxs6rsv3svs6rxn4x5xk",
+      "link": "https://cordn.net/chat/cordn1qgv8wumn8ghj7mn9wakxz7fwwfjkccte9e6x7mmvwvqjqpunqu2rfdyfzrw08zl6ld6t5c8fej4lttkcrdzkw50uhf677cplqqjxydmzvfnrsdph943rsdp5956rqve594snjef395urwdpsxs6rsv3svs6rxn4x5xk",
+      "added": "2027-01-02"
     }
   ]
 }
